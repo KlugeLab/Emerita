@@ -1,0 +1,16 @@
+# Python 3.14
+# Core
+Django==6.0.5
+
+# Web Server
+# gunicorn==22.0.0
+# whitenoise==6.7.0
+
+# Database
+# psycopg==3.2.3
+
+# Forms
+# reportlab==4.0.4
+
+# Bootstrap
+django-adminlte4==0.1.1

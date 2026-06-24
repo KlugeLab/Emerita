@@ -1,0 +1,124 @@
+
+/* Thin */
+@font-face {
+    font-family: 'Carnas';
+    src: url('./Carnas/Carnas Thin.otf') format('opentype');
+    font-weight: 100;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Carnas';
+    src: url('./Carnas/Carnas Thin Italic.otf') format('opentype');
+    font-weight: 100;
+    font-style: italic;
+}
+
+/* Extra Light */
+@font-face {
+    font-family: 'Carnas';
+    src: url('./Carnas/Carnas Extra Light.otf') format('opentype');
+    font-weight: 200;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Carnas';
+    src: url('./Carnas/Carnas Extra Light Italic.otf') format('opentype');
+    font-weight: 200;
+    font-style: italic;
+}
+
+/* Light */
+@font-face {
+    font-family: 'Carnas';
+    src: url('./Carnas/Carnas Light.otf') format('opentype');
+    font-weight: 300;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Carnas';
+    src: url('./Carnas/Carnas Light Italic.otf') format('opentype');
+    font-weight: 300;
+    font-style: italic;
+}
+
+/* Regular */
+@font-face {
+    font-family: 'Carnas';
+    src: url('./Carnas/Carnas Regular.otf') format('opentype');
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Carnas';
+    src: url('./Carnas/Carnas Italic.otf') format('opentype');
+    font-weight: 400;
+    font-style: italic;
+}
+
+/* Medium */
+@font-face {
+    font-family: 'Carnas';
+    src: url('./Carnas/Carnas Medium.otf') format('opentype');
+    font-weight: 500;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Carnas';
+    src: url('./Carnas/Carnas Medium Italic.otf') format('opentype');
+    font-weight: 500;
+    font-style: italic;
+}
+
+/* Bold */
+@font-face {
+    font-family: 'Carnas';
+    src: url('./Carnas/Carnas Bold.otf') format('opentype');
+    font-weight: 700;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Carnas';
+    src: url('./Carnas/Carnas Bold Italic.otf') format('opentype');
+    font-weight: 700;
+    font-style: italic;
+}
+
+/* Extra Bold */
+@font-face {
+    font-family: 'Carnas';
+    src: url('./Carnas/Carnas Extra Bold.otf') format('opentype');
+    font-weight: 800;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Carnas';
+    src: url('./Carnas/Carnas Extra Bold Italic.otf') format('opentype');
+    font-weight: 800;
+    font-style: italic;
+}
+
+/* Black */
+@font-face {
+    font-family: 'Carnas';
+    src: url('./Carnas/Carnas Black.otf') format('opentype');
+    font-weight: 900;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Carnas';
+    src: url('./Carnas/Carnas Black Italic.otf') format('opentype');
+    font-weight: 900;
+    font-style: italic;
+}
+
+body {
+    font-family: 'Carnas', sans-serif;
+}
